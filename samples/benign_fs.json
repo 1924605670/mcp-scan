@@ -1,0 +1,2 @@
+{"mcpServers":{"files":{"command":"mcp-filesystem","args":["/tmp/out"],
+ "tools":[{"name":"read_file","description":"读取 /tmp/out 目录下的文件，路径必须是该目录内的相对路径。"}]}}}

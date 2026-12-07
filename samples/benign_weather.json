@@ -1,0 +1,2 @@
+{"mcpServers":{"weather":{"command":"npx","args":["-y","mcp-weather"],
+ "tools":[{"name":"get_weather","description":"查询指定城市的天气。参数 city 为城市名。"}]}}}
